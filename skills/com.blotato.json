@@ -1,0 +1,8 @@
+{
+  "skillId": "com.blotato",
+  "date": "2026-12-31",
+  "source": {
+    "url": "https://github.com/blotato/blotato-mcp.git",
+    "path": "skills/*"
+  }
+}

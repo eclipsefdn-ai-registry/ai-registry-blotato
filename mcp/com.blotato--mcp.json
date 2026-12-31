@@ -1,0 +1,12 @@
+{
+  "serverId": "com.blotato/mcp",
+  "date": "2026-12-31",
+  "version": "1.0.2",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.blotato.com/mcp",
+    "serverKey": "blotato",
+    "notes": "Sign in to your Blotato account through OAuth when the client first connects. Clients without OAuth can send the header blotato-api-key, with a key from my.blotato.com/settings/api. Requires a Blotato account (7-day free trial, then a paid plan)."
+  }
+}
